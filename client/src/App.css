@@ -1,0 +1,91 @@
+/* Bug 41: CSS with various issues */
+
+.App {
+  /* Bug 42: Typo in property name */
+  text-algin: center;
+  padding: 20px;
+  /* Bug 43: Invalid color value */
+  background-color: #gggggg;
+}
+
+h1 {
+  /* Bug 44: Missing unit */
+  font-size: 32;
+  /* Bug 45: Invalid property value */
+  color: 'blue';
+  margin-bottom: 30px;
+}
+
+.task-form {
+  /* Bug 46: Conflicting display properties */
+  display: flex;
+  display: block;
+  flex-direction: column;
+  /* Bug 47: Width exceeds 100% with padding */
+  width: 100%;
+  padding: 0 50px;
+  margin-bottom: 20px;
+}
+
+.task-form input, .task-form textarea {
+  /* Bug 48: Missing semicolon */
+  margin-bottom: 10px
+  padding: 10px;
+  /* Bug 49: Border syntax error */
+  border: solid 1px #ccc;
+  border-radius: 4px;
+}
+
+.task-list {
+  /* Bug 50: Z-index on non-positioned element */
+  z-index: 10;
+  margin-top: 20px;
+}
+
+.task-item {
+  /* Bug 51: Invalid box-shadow syntax */
+  box-shadow: 0 2px 4px rgba(0, 0, 0);
+  padding: 15px;
+  margin-bottom: 10px;
+  /* Bug 52: Percentage border-radius on element without defined dimensions */
+  border-radius: 50%;
+}
+
+.task-item h3 {
+  /* Bug 53: Conflicting margin values */
+  margin: 0;
+  margin: 10px;
+}
+
+/* Bug 54: Duplicate selector with different styles */
+.task-item {
+  background-color: white;
+}
+
+.task-item button {
+  /* Bug 55: Important overuse */
+  background-color: red !important;
+  color: white !important;
+  border: none !important;
+  padding: 5px 10px !important;
+  cursor: pointer !important;
+}
+
+/* Bug 56: Media query syntax error */
+@media screen and max-width: 768px {
+  .App {
+    padding: 10px;
+  }
+}
+
+/* Bug 57: Pseudo-class syntax error */
+.task-item:hoverr {
+  background-color: #f0f0f0;
+}
+
+/* Bug 58: Missing closing brace for previous rule */
+.priority {
+  /* Bug 59: Float without clear */
+  float: right;
+  /* Bug 60: Fixed positioning without coordinates */
+  position: fixed;
